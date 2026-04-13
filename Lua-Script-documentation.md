@@ -28,7 +28,7 @@ https://discord.com/developers/docs/social-sdk/classdiscordpp_1_1Activity.html
 
 ---
 
-## Debug / Utility
+## Debug
 
 ### `sayHi(): void`
 Prints `Hello!` to the console.
@@ -130,7 +130,7 @@ https://github.com/oshi/oshi
 
 ---
 
-## Networking / Utilities
+## Networking
 
 ### `httpRequest(url: string, requestParams: { method: "GET" | "POST" | "PUT" | "DELETE" | "HEAD", payload?: string }): java.net.http.HttpResponse`
 Performs an HTTP request.
