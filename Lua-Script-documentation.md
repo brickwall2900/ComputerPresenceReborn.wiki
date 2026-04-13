@@ -124,7 +124,7 @@ Sets the URL for Button B.
 ### `getPlatform(): Platform`
 Returns information about the current platform/operating system environment.
 
-### `getSystemInfo(): SystemInfo`
+### `getSystemInfo(): oshi.ffm.SystemInfo`
 Returns system information via OSHI:
 https://github.com/oshi/oshi
 
@@ -132,7 +132,7 @@ https://github.com/oshi/oshi
 
 ## Networking / Utilities
 
-### `httpRequest(url: string, requestParams: { method: "GET" | "POST" | "PUT" | "DELETE" | "HEAD", payload?: string }): void`
+### `httpRequest(url: string, requestParams: { method: "GET" | "POST" | "PUT" | "DELETE" | "HEAD", payload?: string }): java.net.http.HttpResponse`
 Performs an HTTP request.
 
 Parameters:
